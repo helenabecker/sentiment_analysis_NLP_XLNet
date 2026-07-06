@@ -20,7 +20,7 @@ foram:
 - **weight_decay:** 0.01
 - **warmup_ratio:** 0.1
 
-O treino foi feito no Google Colab, em Python. O modelo é salvo em
+O treino foi feito no Google Colab, em Python (precisa adicionar a base de dados em .csv nos arquivos do Colab). O modelo é salvo em
 disco. Não precisa ser re-treinado toda vez, a aplicação apenas carrega o modelo
 pronto e usa.
 
